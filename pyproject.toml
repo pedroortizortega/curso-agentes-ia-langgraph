@@ -1,0 +1,26 @@
+[project]
+name = "curso-agentes-ia-langgraph"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph-cli",
+    "langchain",
+    "langchain_openai",
+    "langgraph-cli[inmem]",
+    "playwright>=1.58.0",
+    "chromium>=0.0.0",
+    "strands-agents>=1.25.0",
+    "strands-agents-tools>=0.2.20",
+    "agentcore>=0.1.6",
+]
+
+[dependency-groups]
+dev = [
+    "grandalf>=0.8",
+    "ipykernel>=7.2.0",
+]
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["*"]
